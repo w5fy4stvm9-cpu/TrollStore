@@ -1,3 +1,6 @@
+> **Credit:** This is a copy of the [opa334](https://github.com/opa334) project's [TrollStore](https://github.com/opa334/TrollStore). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license (LICENSE) is kept unchanged.
+
+
 # TrollStore
 
 TrollStore is a permasigned jailed app that can permanently install any IPA you open in it.
